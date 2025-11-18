@@ -1,0 +1,11 @@
+{
+    "currency": "USD",
+    "items": [],
+    "pricing": {
+        "subtotal": 0,
+        "discounts": 0,
+        "shipping": 0,
+        "taxes": 0,
+        "total": 0
+    }
+}
