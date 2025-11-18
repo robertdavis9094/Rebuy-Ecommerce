@@ -1,0 +1,21 @@
+# Node/Next artifacts
+node_modules/
+.next/
+out/
+dist/
+coverage/
+
+# Environment files
+.env
+.env.*
+
+# Frontend tooling
+.turbo/
+
+# Backend PHP deps and runtime state
+backend/vendor/
+backend/storage/cart.json
+
+# Logs and OS noise
+*.log
+.DS_Store
