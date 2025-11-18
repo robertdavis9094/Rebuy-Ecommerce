@@ -31,6 +31,7 @@ If you tweak ports, set `NEXT_PUBLIC_CART_API_BASE` in `frontend/.env.local` to 
 
 ### CodeIgniter note
 - CodeIgniter 4 is included in `backend/composer.json` per the bonus requirement. Enable PHP's `ext-intl` (macOS/Homebrew: `brew install php-intl`), run `composer install`, and you can pull in CI classes alongside the existing hand-rolled API.
+<<<<<<< HEAD
 
 ---
 
@@ -128,3 +129,5 @@ Responses are JSON with a `data` payload and a `meta.generatedAt` timestamp the 
 5. Optional: clear `storage/cart.json` if you want a clean slate.
 
 I designed the API to be predictable: every write returns the full cart, so the client can trust the server as source of truth.
+=======
+>>>>>>> 92add90e84e0401eaed2966cd5e4fd2730c904ae
